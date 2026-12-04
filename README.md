@@ -1,8 +1,8 @@
 ## Hi, I'm Naveenkumar KS
 
-**AI & Data Engineer at SNS Square**, Coimbatore, India. I build AI agents that run in production, not just in demos.
+I'm an AI & Data Engineer at **SNS Square**, Coimbatore, India. I build AI agents that handle real work for teams.
 
-I started as a CNC machinist on a factory floor. Today I build multi-agent systems, RAG pipelines and data platforms for enterprise teams. Factory work taught me what production means: it has to run reliably, every time.
+I work on multi-agent systems (LangGraph, CrewAI, AutoGen), RAG pipelines (LlamaIndex), AI guardrails (NeMo Guardrails) and data platforms for enterprise teams.
 
 **Now:** building agentic workflows with the Claude Agent SDK, LangGraph and MCP, and writing about taking agents from prototype to production.
 
@@ -33,12 +33,14 @@ I started as a CNC machinist on a factory floor. Today I build multi-agent syste
 
 ### Stack
 
-- **Agents:** Claude Agent SDK · LangChain · LangGraph · Agno · MCP · n8n
+- **Agents:** Claude Agent SDK · LangChain · LangGraph · CrewAI · AutoGen · Agno · MCP · n8n
+- **RAG:** LlamaIndex · LangChain · FAISS · Neo4j
+- **Guardrails & observability:** NeMo Guardrails · LangSmith
 - **LLMs:** Claude · OpenAI · Gemini · Mistral · Groq
 - **Languages:** Python · TypeScript · JavaScript · SQL
 - **Backend & frontend:** FastAPI · Django · Node.js · React · Next.js
 - **Data:** Databricks · Spark · Delta Lake · PostgreSQL · MongoDB · Redis · FAISS · Neo4j
-- **Cloud & tooling:** AWS · Docker · Git · LangSmith
+- **Cloud & tooling:** AWS · Docker · Git
 
 ### Certifications
 
